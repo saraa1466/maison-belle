@@ -1,0 +1,79 @@
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="subtitle">DOBRODOŠLI V MAISON BELLE</p>
+
+      <h1>Vaša lepota.<br />Naš navdih.</h1>
+
+      <p class="hero-description">
+        Odkrijte prostor, kjer se lepota, sprostitev in dobro počutje združijo v popolno izkušnjo.
+      </p>
+
+      <a routerLink="/rezervacija" class="hero-btn"> Rezerviraj termin </a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-heading">
+      <p class="subtitle">RAZVAJANJE PO VAŠI MERI</p>
+      <h2>Naše storitve</h2>
+      <p>Odkrijte naše skrbno izbrane lepotne storitve.</p>
+    </div>
+
+    <div class="service-grid">
+      <app-service-card
+        title="Nega obraza"
+        description="Globinska nega in razvajanje za sijočo ter zdravo kožo."
+        duration="60 minut"
+        price="55 €"
+        image="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800"
+      ></app-service-card>
+
+      <app-service-card
+        title="Manikura"
+        description="Profesionalna nega nohtov za urejen in eleganten videz."
+        duration="45 minut"
+        price="35 €"
+        image="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800"
+      ></app-service-card>
+
+      <app-service-card
+        title="Lash lift"
+        description="Naravni dvig in oblikovanje trepalnic za privihan, poudarjen in odprt pogled."
+        duration="75 minut"
+        price="45 €"
+        image="images/lash-lift.jpeg"
+      ></app-service-card>
+    </div>
+  </section>
+
+  <app-about></app-about>
+
+  <section class="reviews">
+    <div class="section-heading">
+      <p class="subtitle">ZAUPANJE IN ZADOVOLJSTVO</p>
+      <h2>Mnenja naših strank</h2>
+      <p>Vaše zadovoljstvo je naša največja nagrada.</p>
+    </div>
+
+    <div class="review-grid">
+      <app-review-card
+        name="Ana M."
+        comment="Čudovit ambient in izjemno prijazno osebje. Zagotovo se še vrnem!"
+        service="Nega obraza"
+      ></app-review-card>
+
+      <app-review-card
+        name="Nina K."
+        comment="Zelo profesionalna storitev. Z rezultatom sem več kot zadovoljna."
+        service="Manikura"
+      ></app-review-card>
+
+      <app-review-card
+        name="Eva P."
+        comment="Popolna izkušnja od začetka do konca. Toplo priporočam!"
+        service="Lash lift"
+      ></app-review-card>
+    </div>
+  </section>
+</main>

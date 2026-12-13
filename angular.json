@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "lumi-beauty": {
+    "maison-belle": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -29,16 +29,14 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ]
+            "styles": ["src/styles.scss"]
           },
           "configurations": {
             "production": {
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
+                  "maximumWarning": "750kB",
                   "maximumError": "1MB"
                 },
                 {
@@ -61,10 +59,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "lumi-beauty:build:production"
+              "buildTarget": "maison-belle:build:production"
             },
             "development": {
-              "buildTarget": "lumi-beauty:build:development"
+              "buildTarget": "maison-belle:build:development"
             }
           },
           "defaultConfiguration": "development"

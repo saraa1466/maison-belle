@@ -1,0 +1,98 @@
+<section class="admin">
+  <div class="admin-heading">
+    <p class="subtitle">MAISON BELLE ADMINISTRACIJA</p>
+    <h1>Nadzorna plošča</h1>
+    <p>Dobrodošli v administratorskem delu salona.</p>
+  </div>
+
+  <div class="statistics">
+    <div class="stat-card">
+      <fa-icon [icon]="faCalendarDays"></fa-icon>
+      <h2>12</h2>
+      <p>Rezervacije</p>
+    </div>
+
+    <div class="stat-card">
+      <fa-icon [icon]="faUsers"></fa-icon>
+      <h2>8</h2>
+      <p>Stranke</p>
+    </div>
+
+    <div class="stat-card">
+      <fa-icon [icon]="faSpa"></fa-icon>
+      <h2>3</h2>
+      <p>Storitve</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Pregled rezervacij</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Stranka</th>
+          <th>Storitev</th>
+          <th>Datum</th>
+          <th>Ura</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Ana Novak</td>
+          <td>Nega obraza</td>
+          <td>18. 12. 2026</td>
+          <td>10:30</td>
+          <td><span class="confirmed">Potrjeno</span></td>
+        </tr>
+
+        <tr>
+          <td>Nina Kovač</td>
+          <td>Manikura</td>
+          <td>19. 12. 2026</td>
+          <td>14:00</td>
+          <td><span class="pending">V čakanju</span></td>
+        </tr>
+
+        <tr>
+          <td>Eva Horvat</td>
+          <td>Lash lift</td>
+          <td>22. 12. 2026</td>
+          <td>12:00</td>
+          <td><span class="confirmed">Potrjeno</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-title">Upravljanje storitev</h2>
+
+  <div class="service-row">
+    <h3>Nega obraza</h3>
+    <span>55 €</span>
+
+    <button class="edit-button" (click)="uredi('Nega obraza')">Uredi</button>
+
+    <button class="delete-button" (click)="izbrisi('Nega obraza')">Izbriši</button>
+  </div>
+
+  <div class="service-row">
+    <h3>Manikura</h3>
+    <span>35 €</span>
+
+    <button class="edit-button" (click)="uredi('Manikura')">Uredi</button>
+
+    <button class="delete-button" (click)="izbrisi('Manikura')">Izbriši</button>
+  </div>
+
+  <div class="service-row">
+    <h3>Lash lift</h3>
+    <span>45 €</span>
+
+    <button class="edit-button" (click)="uredi('Lash lift')">Uredi</button>
+
+    <button class="delete-button" (click)="izbrisi('Lash lift')">Izbriši</button>
+  </div>
+</section>

@@ -1,0 +1,165 @@
+.admin {
+  padding: 70px 8%;
+  background-color: #faf7f3;
+  min-height: 80vh;
+}
+
+.admin-heading {
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  color: #b58b7d;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: normal;
+  color: #59443d;
+  margin: 15px 0;
+}
+
+.admin-heading p {
+  color: #806b60;
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.stat-card {
+  background-color: white;
+  border: 1px solid #e8ddd5;
+  padding: 30px;
+}
+
+.stat-card fa-icon {
+  color: #b58b7d;
+  font-size: 25px;
+}
+
+.stat-card h2 {
+  font-size: 36px;
+  color: #59443d;
+  margin: 15px 0 5px;
+}
+
+.stat-card p {
+  color: #806b60;
+  margin: 0;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 30px;
+  color: #59443d;
+  margin-top: 50px;
+  margin-bottom: 25px;
+}
+
+.table-container {
+  overflow-x: auto;
+  background-color: white;
+  border: 1px solid #e8ddd5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #f0e5dc;
+  color: #59443d;
+  text-align: left;
+  padding: 20px;
+}
+
+td {
+  color: #806b60;
+  padding: 20px;
+  border-bottom: 1px solid #e8ddd5;
+  white-space: nowrap;
+}
+
+.confirmed {
+  background-color: honeydew;
+  color: darkgreen;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.pending {
+  background-color: oldlace;
+  color: darkgoldenrod;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.service-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background-color: white;
+  border: 1px solid #e8ddd5;
+}
+
+.service-row h3 {
+  flex: 1;
+  color: #59443d;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 0;
+}
+
+.service-row span {
+  color: #806b60;
+  margin-right: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.edit-button {
+  background-color: #b58b7d;
+  color: white;
+  border: 1px solid #b58b7d;
+}
+
+.delete-button {
+  background-color: white;
+  color: #b58b7d;
+  border: 1px solid #b58b7d;
+}
+
+.edit-button:hover {
+  background-color: #9c7467;
+}
+
+.delete-button:hover {
+  background-color: #f0e5dc;
+}
+
+@media (max-width: 768px) {
+  .statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .service-row {
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}

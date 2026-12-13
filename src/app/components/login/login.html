@@ -1,0 +1,35 @@
+<section class="login">
+  <div class="login-image">
+    <div class="image-text">
+      <h2>Maison Belle</h2>
+      <p>Vaš trenutek lepote in sprostitve.</p>
+    </div>
+  </div>
+
+  <div class="login-content">
+    <form class="login-form">
+      <p class="subtitle">DOBRODOŠLI NAZAJ</p>
+
+      <h1>Prijava</h1>
+
+      <p class="description">Prijavite se v svoj uporabniški račun.</p>
+
+      <mat-form-field appearance="outline">
+        <mat-label>E-pošta</mat-label>
+        <input matInput type="email" name="email" [(ngModel)]="email" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Geslo</mat-label>
+        <input matInput type="password" name="geslo" [(ngModel)]="geslo" required />
+      </mat-form-field>
+
+      <button mat-flat-button type="button" (click)="prijava()">Prijavi se</button>
+
+      <p class="register-link">
+        Še nimate računa?
+        <a routerLink="/registracija">Registrirajte se</a>
+      </p>
+    </form>
+  </div>
+</section>

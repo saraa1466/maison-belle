@@ -1,0 +1,72 @@
+.appointments {
+  background-color: #faf7f3;
+  padding: 80px 8%;
+  min-height: 80vh;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  color: #b58b7d;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: normal;
+  color: #59443d;
+  margin: 15px 0;
+}
+
+.page-heading p {
+  color: #806b60;
+}
+
+.new-booking {
+  display: inline-block;
+  background-color: #b58b7d;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.new-booking:hover {
+  background-color: #9c7467;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
+  color: #59443d;
+  margin-top: 45px;
+  margin-bottom: 25px;
+}
+
+.appointment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+@media (max-width: 1000px) {
+  .appointment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .appointment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}

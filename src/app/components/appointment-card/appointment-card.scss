@@ -1,0 +1,53 @@
+.appointment-card {
+  background-color: white;
+  border: 1px solid #e8ddd5;
+  padding: 30px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: normal;
+  color: #59443d;
+  margin: 0;
+}
+
+.status {
+  background-color: #f0e5dc;
+  color: #806b60;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+p {
+  color: #806b60;
+  font-size: 15px;
+}
+
+fa-icon {
+  color: #b58b7d;
+  margin-right: 10px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e8ddd5;
+  margin-top: 25px;
+  padding-top: 20px;
+  color: #806b60;
+}
+
+strong {
+  color: #59443d;
+  font-size: 22px;
+}

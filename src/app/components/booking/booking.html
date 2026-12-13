@@ -1,0 +1,63 @@
+<section class="booking">
+  <div class="booking-heading">
+    <p>ČAS SAMO ZA VAS</p>
+    <h1>Rezervirajte svoj termin</h1>
+    <span>Izberite storitev in termin, ki vam najbolj ustreza.</span>
+  </div>
+
+  <form class="booking-form">
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Ime</mat-label>
+        <input matInput name="ime" [(ngModel)]="ime" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Priimek</mat-label>
+        <input matInput name="priimek" [(ngModel)]="priimek" required />
+      </mat-form-field>
+    </div>
+
+    <mat-form-field appearance="outline">
+      <mat-label>E-pošta</mat-label>
+      <input matInput type="email" name="email" [(ngModel)]="email" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Telefonska številka</mat-label>
+      <input matInput type="tel" name="telefon" [(ngModel)]="telefon" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Izberite storitev</mat-label>
+
+      <mat-select name="storitev" [(ngModel)]="storitev" required>
+        <mat-option value="Nega obraza">Nega obraza – 55 €</mat-option>
+        <mat-option value="Manikura">Manikura – 35 €</mat-option>
+        <mat-option value="Lash lift">Lash lift – 45 €</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Datum</mat-label>
+        <input matInput type="date" name="datum" [(ngModel)]="datum" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Ura</mat-label>
+
+        <mat-select name="ura" [(ngModel)]="ura" required>
+          <mat-option value="09:00">09:00</mat-option>
+          <mat-option value="10:30">10:30</mat-option>
+          <mat-option value="12:00">12:00</mat-option>
+          <mat-option value="14:00">14:00</mat-option>
+          <mat-option value="15:30">15:30</mat-option>
+          <mat-option value="17:00">17:00</mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+
+    <button mat-flat-button type="button" (click)="rezerviraj()">Potrdi rezervacijo</button>
+  </form>
+</section>

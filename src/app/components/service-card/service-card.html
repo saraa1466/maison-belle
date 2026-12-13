@@ -1,0 +1,16 @@
+<div class="service-card">
+  <img [src]="image" [alt]="title" />
+
+  <div class="card-content">
+    <h3>{{ title }}</h3>
+
+    <p>{{ description }}</p>
+
+    <div class="service-details">
+      <span>{{ duration }}</span>
+      <strong>{{ price }}</strong>
+    </div>
+
+    <a routerLink="/rezervacija" class="service-button"> Rezerviraj termin </a>
+  </div>
+</div>

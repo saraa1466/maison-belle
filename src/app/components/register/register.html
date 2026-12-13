@@ -1,0 +1,57 @@
+<section class="register">
+  <div class="register-content">
+    <form class="register-form">
+      <p class="subtitle">POSTANITE DEL MAISON BELLE</p>
+
+      <h1>Registracija</h1>
+
+      <p class="description">Ustvarite svoj račun in si rezervirajte trenutek zase.</p>
+
+      <div class="form-row">
+        <mat-form-field appearance="outline">
+          <mat-label>Ime</mat-label>
+          <input matInput name="ime" [(ngModel)]="ime" required />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Priimek</mat-label>
+          <input matInput name="priimek" [(ngModel)]="priimek" required />
+        </mat-form-field>
+      </div>
+
+      <mat-form-field appearance="outline">
+        <mat-label>E-pošta</mat-label>
+        <input matInput type="email" name="email" [(ngModel)]="email" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Telefonska številka</mat-label>
+        <input matInput type="tel" name="telefon" [(ngModel)]="telefon" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Geslo</mat-label>
+        <input matInput type="password" name="geslo" [(ngModel)]="geslo" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Potrdite geslo</mat-label>
+        <input matInput type="password" name="potrdiGeslo" [(ngModel)]="potrdiGeslo" required />
+      </mat-form-field>
+
+      <button mat-flat-button type="button" (click)="registracija()">Ustvari račun</button>
+
+      <p class="login-link">
+        Že imate račun?
+        <a routerLink="/prijava">Prijavite se</a>
+      </p>
+    </form>
+  </div>
+
+  <div class="register-image">
+    <div class="image-text">
+      <h2>Lepota je v vas.</h2>
+      <p>Mi poskrbimo, da zasije.</p>
+    </div>
+  </div>
+</section>

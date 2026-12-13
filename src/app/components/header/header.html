@@ -1,0 +1,37 @@
+<header class="header">
+  <a routerLink="/" class="logo"> Maison <span>Belle</span> </a>
+
+  <nav class="navigation">
+    <a routerLink="/">Domov</a>
+    <a routerLink="/" fragment="services">Storitve</a>
+    <a routerLink="/" fragment="about">O nas</a>
+    <a routerLink="/" fragment="contact">Kontakt</a>
+  </nav>
+
+  <div class="header-buttons">
+    <a routerLink="/prijava" class="booking-button" [hidden]="auth.vloga() !== ''">
+      <fa-icon [icon]="faUser"></fa-icon>
+      Prijava
+    </a>
+
+    <a routerLink="/moje-rezervacije" class="booking-button" [hidden]="auth.vloga() !== 'stranka'">
+      <fa-icon [icon]="faUser"></fa-icon>
+      Moje rezervacije
+    </a>
+
+    <a routerLink="/admin" class="booking-button" [hidden]="auth.vloga() !== 'admin'">
+      <fa-icon [icon]="faGear"></fa-icon>
+      Administracija
+    </a>
+
+    <a routerLink="/rezervacija" class="booking-button" [hidden]="auth.vloga() === 'admin'">
+      <fa-icon [icon]="faCalendarDays"></fa-icon>
+      Rezerviraj termin
+    </a>
+
+    <button type="button" class="booking-button" [hidden]="auth.vloga() === ''" (click)="odjava()">
+      <fa-icon [icon]="faRightFromBracket"></fa-icon>
+      Odjava
+    </button>
+  </div>
+</header>

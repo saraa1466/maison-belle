@@ -1,0 +1,75 @@
+footer {
+  background-color: #59443d;
+  color: #f0e5dc;
+  padding: 60px 8% 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+h2 span {
+  color: #d3ada0;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: normal;
+  color: white;
+  margin-bottom: 20px;
+}
+
+p,
+a {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e0d0c7;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #806b60;
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer-contact fa-icon {
+  color: #d3ada0;
+  margin-right: 10px;
+}

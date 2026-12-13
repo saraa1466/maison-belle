@@ -1,0 +1,21 @@
+<div class="appointment-card">
+  <div class="card-top">
+    <h3>{{ storitev }}</h3>
+    <span class="status">{{ status }}</span>
+  </div>
+
+  <p>
+    <fa-icon [icon]="faCalendarDays"></fa-icon>
+    {{ datum }}
+  </p>
+
+  <p>
+    <fa-icon [icon]="faClock"></fa-icon>
+    {{ ura }}
+  </p>
+
+  <div class="card-bottom">
+    <span>Cena storitve</span>
+    <strong>{{ cena }}</strong>
+  </div>
+</div>

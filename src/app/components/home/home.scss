@@ -1,0 +1,141 @@
+.hero {
+  min-height: 620px;
+  padding: 80px 10%;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(rgba(40, 25, 20, 0.5), rgba(40, 25, 20, 0.3)),
+    url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1800');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 650px;
+  color: white;
+}
+
+.subtitle {
+  color: #b58b7d;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+
+.hero .subtitle {
+  color: #c9a58f;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: normal;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 500px;
+  margin-bottom: 35px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #b58b7d;
+  color: white;
+  padding: 16px 30px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #9c7467;
+}
+
+/* Storitve */
+
+.services {
+  padding: 100px 8%;
+  background-color: #faf7f3;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: normal;
+  color: #59443d;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #806b60;
+  line-height: 1.8;
+}
+
+.section-heading .subtitle {
+  color: #b58b7d;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Mnenja strank */
+
+.reviews {
+  padding: 100px 8%;
+  background-color: #faf7f3;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Prilagoditev za telefone */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+    padding: 60px 7%;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .services {
+    padding: 60px 7%;
+  }
+
+  .reviews {
+    padding: 60px 7%;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+}

@@ -1,0 +1,44 @@
+<section class="appointments">
+  <div class="page-heading">
+    <p class="subtitle">MOJ UPORABNIŠKI RAČUN</p>
+    <h1>Moje rezervacije</h1>
+    <p>Preglejte svoje prihajajoče termine in pretekle obiske.</p>
+
+    <a routerLink="/rezervacija" class="new-booking"> Nova rezervacija </a>
+  </div>
+
+  <h2>Prihajajoči termini</h2>
+
+  <div class="appointment-grid">
+    <app-appointment-card
+      storitev="Nega obraza"
+      datum="18. december 2026"
+      ura="10:30"
+      cena="55 €"
+      status="Potrjeno"
+    >
+    </app-appointment-card>
+
+    <app-appointment-card
+      storitev="Manikura"
+      datum="22. december 2026"
+      ura="14:00"
+      cena="35 €"
+      status="Potrjeno"
+    >
+    </app-appointment-card>
+  </div>
+
+  <h2>Pretekli obiski</h2>
+
+  <div class="appointment-grid">
+    <app-appointment-card
+      storitev="Lash lift"
+      datum="5. december 2026"
+      ura="12:00"
+      cena="45 €"
+      status="Zaključeno"
+    >
+    </app-appointment-card>
+  </div>
+</section>
